@@ -1,5 +1,3 @@
-Welcome to the generator-angular-fullstack wiki!
-
-FAQ
-***
-
+## Documentation
+----------
+Please see the Documentation for gettting started.
