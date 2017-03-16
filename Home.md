@@ -1,3 +1,3 @@
 [Documentation](https://angular-fullstack.github.io/get-started/)
 ----------
-Please see the Documentation for gettting started.
+See the [Getting Started](https://angular-fullstack.github.io/get-started/) guide for more information
