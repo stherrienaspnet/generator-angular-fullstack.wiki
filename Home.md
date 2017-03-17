@@ -4,8 +4,8 @@ See the [Getting Started](https://angular-fullstack.github.io/get-started/) docu
 
 # [FAQ](https://angular-fullstack.github.io/get-started/)
 
-Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ) for frequently  ask questions by users.
+Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ) for frequently  ask question by users.
 
 # [Common Errrors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors)
 
-Please see the [Common Errors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors) section for common errors encountered by users.
+Please see the [Common Errors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors) section for common error encountered by users.
