@@ -4,4 +4,4 @@ See the [Getting Started](https://angular-fullstack.github.io/get-started/) docu
 
 # [FAQ](https://angular-fullstack.github.io/get-started/)
 
-See the [FAQ](https://angular-fullstack.github.io/get-started/) section...
+Please see the [FAQ](https://angular-fullstack.github.io/get-started/) for common questions.
