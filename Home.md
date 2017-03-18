@@ -2,6 +2,7 @@
 [Webpack error when sass styling used](#webpack-sass-error)  
 
 <a name="webpack-sass-error"/>
+
 ### Webpack error when sass styling used
 
 ```
