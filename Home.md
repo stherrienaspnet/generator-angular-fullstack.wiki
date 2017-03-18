@@ -2,7 +2,7 @@
 [Webpack error when sass styling used](#webpack-sass-error)  
 
 <a name="webpack-sass-error"/>
-#### Webpack error when sass styling used
+## Webpack error when sass styling used
 
 ```
 Uncaught Error: Cannot find module "!!../../node_modules/css-loader/index.js!
