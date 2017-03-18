@@ -1,8 +1,7 @@
 ```
-Check out the [<i class="icon-upload"></i> Publish a document](#publish-a-document) section for a description of the different output formats.
+No language indicated, so no syntax highlighting. 
+But let's throw in a <b>tag</b>.
 ```
-
-
 
 
 
