@@ -14,7 +14,7 @@ Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-full
 
 Please see the [Common Errors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors) section for common error encountered by users.
 
-> **Tip:** Check out the [<i class="icon-upload"></i> Publish a document](#publish-a-document) section for a description of the different output formats.
-#### <i class="icon-file"></i> Create a document
+`Check out the [<i class="icon-upload"></i> Publish a document](#publish-a-document) section for a description of the different output formats.`
+
 
 
