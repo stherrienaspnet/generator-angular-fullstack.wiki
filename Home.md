@@ -4,7 +4,7 @@ See the [Getting Started](https://angular-fullstack.github.io/get-started/) docu
 
 # [Live Support](https://gitter.im/angular-fullstack/generator-angular-fullstack)
 
-Join our channel on [Gitter Channel](https://gitter.im/angular-fullstack/generator-angular-fullstack) to get support from the user community.
+Join our channel on [Gitter](https://gitter.im/angular-fullstack/generator-angular-fullstack) to get support from the user community.
 
 # [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ)
 
