@@ -14,4 +14,6 @@ Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-full
 
 Please see the [Common Errors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors) section for common error encountered by users.
 
+#### <i class="icon-file"></i> Create a document
+
 
