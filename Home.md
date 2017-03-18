@@ -1,10 +1,7 @@
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+##### Errors list  
+[Webpack error when sass styling used](#webpack-sass-error)  
 
+<a name="webpack-sass-error"/>
 #### Webpack error when sass styling used
 
 ```
