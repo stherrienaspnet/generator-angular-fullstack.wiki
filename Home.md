@@ -1,3 +1,4 @@
+[TOC]
 
 #### Webpack error when sass styling used
 
