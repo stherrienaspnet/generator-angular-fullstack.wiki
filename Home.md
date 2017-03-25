@@ -1,4 +1,4 @@
-[How to debug mocha test using WebStorm IDE](#webstorm-debug-mocha-config)  
+[How to debug mocha tests using WebStorm IDE](#webstorm-debug-mocha-config)  
 
 <a name="webstorm-debug-mocha-config"/>
 
