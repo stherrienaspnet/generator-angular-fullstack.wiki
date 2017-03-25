@@ -9,7 +9,7 @@
 To enable debugging of the tests we must assign parameters when using mocha. 
 For ease of use we define these parameters by default for the project.
 
-Replace the ''<install-location>'' path with your project path.
+Replace the <install-location> path with your project path.
 ```
 
 >To run all the tests do not forget to have an instance of MongoDB up and running.
