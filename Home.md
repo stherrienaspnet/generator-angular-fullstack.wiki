@@ -1,8 +1,8 @@
-[Webpack error when sass styling used](#webpack-sass-error)  
+[How to debug mocha test using WebStorm IDE](#webstorm-debug-mocha-config)  
 
-<a name="webpack-sass-error"/>
+<a name="webstorm-debug-mocha-config"/>
 
-### Webpack error when sass styling used
+### How to debug mocha test using WebStorm IDE
 
 ```
 Uncaught Error: Cannot find module "!!../../node_modules/css-loader/index.js!
