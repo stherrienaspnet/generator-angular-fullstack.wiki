@@ -2,8 +2,9 @@
 
 <a name="webstorm-debug-mocha-config"/>
 
-### How to debug mocha test using WebStorm IDE
+### How to debug mocha tests using WebStorm IDE
 
+![mocha debug configuration](https://raw.githubusercontent.com/stherrienaspnet/wiki-images/master/webstorm-mocha-debug-config.png)
 ```
 Uncaught Error: Cannot find module "!!../../node_modules/css-loader/index.js!
 ../../node_modules/sass-loader/index.js!./app.scss"
